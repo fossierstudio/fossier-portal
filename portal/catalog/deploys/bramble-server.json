@@ -1,48 +1,8 @@
 {
   "description": "Completed runs of deploy.yml on main",
   "target": "production",
-  "exportedAt": "2026-12-22T13:55:11.363Z",
+  "exportedAt": "2026-12-23T13:40:41.343Z",
   "runs": [
-    {
-      "startedAt": "2026-04-03T07:30:06Z",
-      "minutes": 344520.5,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-03T07:38:40Z",
-      "minutes": 344512,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-04T03:12:54Z",
-      "minutes": 343436.6,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-04T03:58:27Z",
-      "minutes": 343391.4,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-04T07:33:58Z",
-      "minutes": 343182.1,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-04T08:55:09Z",
-      "minutes": 343106.2,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-04T09:24:13Z",
-      "minutes": 343077.5,
-      "result": "success"
-    },
-    {
-      "startedAt": "2026-04-04T09:46:58Z",
-      "minutes": 343054.8,
-      "result": "success"
-    },
     {
       "startedAt": "2026-04-05T07:28:02Z",
       "minutes": 341794.3,
